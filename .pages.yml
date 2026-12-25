@@ -16,25 +16,51 @@ content:
       - { name: location, label: City, type: string }
       - { name: since, label: Working since (year), type: string }
 
-      - name: heroImage
-        label: Top photo (upload)
-        description: Upload a wide photo. If empty, the Google Drive link below is used.
-        type: image
-      - name: heroDriveLink
-        label: Top photo (Google Drive link)
-        description: Right-click the photo in Drive > Share > Copy link. File must be "Anyone with the link".
-        type: string
-      - { name: heroCaption, label: Top photo caption, type: string }
-
-      - name: photos
-        label: Selected photos (6–8 is best)
+      - name: hero
+        label: Top photos (open through the eye, 4-6 is best)
         type: object
         list: true
         fields:
           - { name: title, label: Title, type: string }
-          - { name: project, label: Client / project, type: string }
-          - { name: image, label: Photo (upload), type: image }
-          - { name: driveLink, label: Or Google Drive link, type: string }
+          - { name: project, label: Client, type: string }
+          - { name: image, label: Photo, type: image }
+          - { name: focus, label: 'Phone crop centre, e.g. 50% 50%', type: string }
+
+      - name: cars
+        label: Cars (6 photos)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: project, label: Client, type: string }
+          - { name: image, label: Photo, type: image }
+
+      - name: details
+        label: Up close (4 photos)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: project, label: Client, type: string }
+          - { name: image, label: Photo, type: image }
+
+      - name: events
+        label: Launches
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: project, label: Client, type: string }
+          - { name: image, label: Photo, type: image }
+
+      - name: more
+        label: More work (small photos)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: project, label: Client, type: string }
+          - { name: image, label: Photo, type: image }
 
       - { name: photoArchive, label: Google Drive photo archive link, type: string }
       - { name: youtubeChannel, label: YouTube channel link, type: string }
