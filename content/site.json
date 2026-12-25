@@ -4,63 +4,153 @@
   "tagline": "Cars, brands and people — shot with an engineer's eye.",
   "location": "Baghdad, Iraq",
   "since": "2019",
-  "heroImage": "/img/uploads/hero-studio.jpg",
-  "heroDriveLink": "",
-  "heroCaption": "Lexus LX — studio session, Baghdad",
-  "photos": [
+  "hero": [
+    {
+      "title": "Range Rover Sport",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/rrs-night.jpg",
+      "focus": "51% 50%"
+    },
     {
       "title": "Defender 110",
       "project": "Jaguar Land Rover Iraq",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/12x1EkJPUoXhRG2IZ4vT949jGArqpsQTV/view"
+      "image": "/img/shots/defender-road.jpg",
+      "focus": "52% 50%"
+    },
+    {
+      "title": "Lexus ES",
+      "project": "Lexus Iraq",
+      "image": "/img/shots/lexus-es.jpg",
+      "focus": "50% 50%"
+    },
+    {
+      "title": "Hilux 2027",
+      "project": "Toyota Iraq",
+      "image": "/img/shots/hilux-front.jpg",
+      "focus": "50% 50%"
+    },
+    {
+      "title": "Range Rover Sport interior",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/interior-night.jpg",
+      "focus": "38% 50%"
     },
     {
       "title": "Range Rover Sport SV",
       "project": "Jaguar Land Rover Iraq",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/1vgdf1BRkZJxr7OGaC1iVcHr3DVIMafcR/view"
+      "image": "/img/shots/rrs-sv.jpg",
+      "focus": "53% 50%"
+    }
+  ],
+  "cars": [
+    {
+      "title": "Defender 110",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/defender-road-rear.jpg"
     },
     {
-      "title": "Lexus RX — interior",
-      "project": "Lexus Iraq",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/1_DlQMmQMLVZpP7ffbJ-LgJHFIMHqwdT2/view"
+      "title": "Hilux 2027",
+      "project": "Toyota Iraq",
+      "image": "/img/shots/hilux-side.jpg"
     },
+    {
+      "title": "Hilux 2027",
+      "project": "Toyota Iraq",
+      "image": "/img/shots/hilux-above.jpg"
+    },
+    {
+      "title": "Range Rover SV",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/rr-sv.jpg"
+    },
+    {
+      "title": "Range Rover Sport",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/rrs-showroom.jpg"
+    },
+    {
+      "title": "Defender, Al-Bdoor",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/defender-albdoor.jpg"
+    }
+  ],
+  "details": [
+    {
+      "title": "Range Rover seat stitching",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/detail-seat.jpg"
+    },
+    {
+      "title": "Range Rover key",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/detail-key.jpg"
+    },
+    {
+      "title": "Range Rover Sport cabin",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/interior-red.jpg"
+    },
+    {
+      "title": "Range Rover Sport cabin at night",
+      "project": "Jaguar Land Rover Iraq",
+      "image": "/img/shots/interior-side.jpg"
+    }
+  ],
+  "events": [
+    {
+      "title": "Toyota showroom launch",
+      "project": "Toyota Iraq",
+      "image": "/img/shots/event-toyota.jpg"
+    },
+    {
+      "title": "Hilux before the reveal",
+      "project": "Toyota Iraq",
+      "image": "/img/shots/event-hilux-covers.jpg"
+    },
+    {
+      "title": "Hilux launch night",
+      "project": "Toyota Iraq",
+      "image": "/img/shots/event-hilux-rear.jpg"
+    },
+    {
+      "title": "Al Markaba Al Mutamada opening",
+      "project": "Toyota",
+      "image": "/img/shots/event-opening.jpg"
+    },
+    {
+      "title": "Land Cruiser arrival",
+      "project": "Toyota Iraq",
+      "image": "/img/shots/event-landcruiser.jpg"
+    }
+  ],
+  "more": [
     {
       "title": "Defender '26",
       "project": "Jaguar Land Rover Iraq",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/1RXbfWLLR7H18LVhxvD0I_XVfO37-SlZo/view"
+      "image": "/img/shots/more-defender-26.jpg"
+    },
+    {
+      "title": "Lexus RX interior",
+      "project": "Lexus Iraq",
+      "image": "/img/shots/more-lexus-rx.jpg"
     },
     {
       "title": "F-PACE",
       "project": "Jaguar",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/1Jabo_9bot9IkfWmza6P8c_uXjPa4qBF6/view"
-    },
-    {
-      "title": "Defender — Al-Bdoor",
-      "project": "Jaguar Land Rover Iraq",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/1TNGoXrNnAkTxkdsqb_WlfUWdBx6xy3xi/view"
+      "image": "/img/shots/more-fpace.jpg"
     },
     {
       "title": "Labor Day",
-      "project": "STA — Jaguar Land Rover",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/1Y5WLu-ogiI1ZXxQN4kDu_Gp2BRRpZepX/view"
-    },
-    {
-      "title": "Astro",
-      "project": "Night sky series",
-      "image": "",
-      "driveLink": "https://drive.google.com/file/d/17lveAFJt2v0hZdwdGm5kNTIgfs5No-f7/view"
+      "project": "STA, Jaguar Land Rover",
+      "image": "/img/shots/more-laborday.jpg"
     }
   ],
   "photoArchive": "https://drive.google.com/drive/folders/1DD17ttvukeS8cBWzFHYWd7wK37IY7-up?usp=sharing",
   "youtubeChannel": "https://www.youtube.com/@Alialsumary",
   "youtubePlaylist": "UUTBVQLcyj7yi5ewlZxMimVA",
-  "featuredVideos": [],
+  "featuredVideos": [
+
+  ],
   "clients": [
     "Toyota Iraq",
     "Lexus Iraq",
